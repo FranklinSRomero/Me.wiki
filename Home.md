@@ -32,8 +32,8 @@ Este tutorial te guiará paso a paso para instalar los archivos necesarios para 
 1. **Inicia sesión en SKlauncher**
    - Abre SKlauncher e inicia sesión. Puedes usar una cuenta de Mojang/Microsoft o jugar en modo "offline".
 
-2. **Crear un Perfil Nuevo**
-   - En la pestaña principal del launcher, selecciona la versión de Minecraft 1.20.1 y elige la opción de Fabric.
+2. **Crear una instalacion de juego Nuevo**
+   - En la pestaña principal del launcher dale al simbolo + al lado del texto instalation manager,despues selecciona la versión de Minecraft 1.20.1 y elige la opción de Fabric.
    - Asegúrate de que el perfil esté nombrado de manera similar a "Create-Fabric".
 
 3. **Configurar el Directorio de Juego**
